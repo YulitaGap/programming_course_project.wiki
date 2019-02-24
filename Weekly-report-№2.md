@@ -13,4 +13,7 @@ ________________________________________________________________________________
     -package.json
 
 ### 5.	Написання python модуля для роботи з отриманими json-файлами.
-    -Example_wrapper.py
+ :arrow_forward:https://github.com/YulitaGap/programming_course_work/blob/master/scripts/api_json_parse.py
+  
+
+    
